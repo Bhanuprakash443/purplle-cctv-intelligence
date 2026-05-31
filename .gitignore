@@ -1,0 +1,40 @@
+# Purplle AI Store Intelligence System - Git Exclusion Manifest
+
+# Large Media & Video Footages (Do NOT include in Repository)
+/CCTV Footage/
+/frontend/frame_CAM*.jpg
+
+# Machine Learning Weights & Models (Do NOT include in Repository)
+/*.pt
+/Model/*.pt
+/Model/yolov8n.pt
+/Model/yolo11n.pt
+
+# Excel Store Layouts & Data Sheets
+/*.xlsx
+
+# CSV Sales Transactions Datasets
+/*.csv
+
+# Local SQLite Database Files
+/Model/*.db
+/Model/store_intelligence.db
+
+# Python runtime artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+
+# OS-specific temporary files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini

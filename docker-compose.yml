@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  store-intelligence:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: purplle_store_intelligence
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount the local folder into the app workspace for real-time video/csv ingestion
+      - .:/app
+    environment:
+      - PORT=8000
+    restart: unless-stopped
